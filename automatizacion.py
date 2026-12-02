@@ -12,11 +12,11 @@ def main():
         },
 
         {
-            "nombre": "Frames_Only_30s",
+            "nombre": "Frames_Only_60s",
             "argumentos": [
-                "--output-dir", "resultados/experimento_frames_only_30s",
+                "--output-dir", "resultados/experimento_frames_only_60s",
                 "--frames-only", "True",
-                "--seconds-stride", "30"
+                "--seconds-stride", "60"
             ]
         },
                 {
@@ -28,12 +28,12 @@ def main():
             ]
         },
         {
-            "nombre": "Multimodal_30s",
+            "nombre": "Multimodal_36s",
             "argumentos": [
-                "--output-dir", "resultados/experimento_multimodal_30s",
+                "--output-dir", "resultados/experimento_multimodal_60s",
                 "--text-only", "false",
                 "--frames-only", "false",
-                "--seconds-stride", "30"
+                "--seconds-stride", "60"
             ]
         },
         {
@@ -51,7 +51,7 @@ def main():
                 "--output-dir", "resultados/experimento_visual_then_epg",
                 "--two-stage", "True",
                 "--two-stage-mode", "visual_then_epg",
-                "--seconds-stride", "30"
+                "--seconds-stride", "60"
             ]
         },
         {
@@ -60,7 +60,7 @@ def main():
                 "--output-dir", "resultados/experimento_epg_then_visual",
                 "--two-stage", "True",
                 "--two-stage-mode", "epg_then_visual",
-                "--seconds-stride", "30"
+                "--seconds-stride", "60"
             ]
         }
     ]
