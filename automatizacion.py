@@ -19,23 +19,6 @@ def main():
                 "--seconds-stride", "60"
             ]
         },
-                {
-            "nombre": "Frames_Only_60s",
-            "argumentos": [
-                "--output-dir", "resultados/experimento_frames_only_60s",
-                "--frames-only", "True",
-                "--seconds-stride", "60"
-            ]
-        },
-        {
-            "nombre": "Multimodal_60s",
-            "argumentos": [
-                "--output-dir", "resultados/experimento_multimodal_60s",
-                "--text-only", "false",
-                "--frames-only", "false",
-                "--seconds-stride", "60"
-            ]
-        },
         {
             "nombre": "Multimodal_60s",
             "argumentos": [
