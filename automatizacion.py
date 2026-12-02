@@ -65,7 +65,7 @@ def main():
         }
     ]
 
-    base_script = "run_all_videos_docker.py"
+    base_script = "run_all_videos.py"
 
     print("=" * 50)
     print("INICIANDO AUTOMATIZACIÓN DE EXPERIMENTOS")
