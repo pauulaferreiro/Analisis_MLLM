@@ -7,7 +7,7 @@ from collections import Counter
 
 import pandas as pd
 
-from pipeline_docker import VideoClassifier
+from pipeline import VideoClassifier
 from logger_config import log
 
 VALID_FRAME_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
