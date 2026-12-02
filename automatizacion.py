@@ -28,7 +28,7 @@ def main():
             ]
         },
         {
-            "nombre": "Multimodal_36s",
+            "nombre": "Multimodal_60s",
             "argumentos": [
                 "--output-dir", "resultados/experimento_multimodal_60s",
                 "--text-only", "false",
